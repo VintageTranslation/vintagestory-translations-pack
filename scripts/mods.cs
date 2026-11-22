@@ -211,7 +211,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
     {
         var modName = entry["name"]?.ToString() ?? entry["slug"]?.ToString() ?? "?";
         var slug = entry["slug"]?.ToString();
-        var number = entry["directory"]?.Type == NJson.Linq.JTokenType.Integer ? (int?)entry["directory"]!.Value<int>() : null;
+        var number = entry["directory"]?.Type == NJson.Linq.JTokenType.Integer ? (int?)(int)entry["directory"]! : null;
         var modVersion = entry["version"]?.ToString() ?? "unknown";
         if (slug is null || number is null)
         {
