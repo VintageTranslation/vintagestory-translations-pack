@@ -3,8 +3,8 @@
 #:package Newtonsoft.Json@13.0.4
 
 // Builds the translations pack from the files Rusty Scriptorium pushes into this repository (README.md):
-// pack.json lists the projects of the pack with their working version and the numbered directory <slug>/<N>/ holding the English
-// files and the exported translations. Nothing is downloaded and no file of the workbench is changed here.
+// pack.json lists the projects of the pack with their working version, the numbered directory <slug>/<N>/ holding the English
+// files and the exported translations, and per language whether the project enters the pack (also a partly translated one). Nothing is downloaded and no file of the workbench is changed here.
 
 using System;
 using System.IO;
@@ -203,7 +203,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
 
     Log($"🏗️  Building pack {packName}...", ConsoleColor.Blue);
 
-    var modStats = new List<(string name, string version, string hash, int translated, int total, bool complete)>();
+    var modStats = new List<(string name, string version, string hash, int translated, int total, double percent, bool complete)>();
     var mergedFiles = new Dictionary<string, NJson.Linq.JObject>(StringComparer.Ordinal);
     var packedDirectories = new List<string>();
 
@@ -240,14 +240,26 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         var plJson = MergeJsons(modName, plFiles);
         var (total, translated) = CountTranslated(enJson, plJson);
         var complete = total > 0 && translated == total;
-        modStats.Add((modName, modVersion, ComputeJsonHash(plJson), translated, total, complete));
-        if (!complete)
+        // The workshop decides whether the project enters in this language (pack.json "languages", D-875 of Rusty Scriptorium): every project with at
+        // least one translated text. The texts without a translation are simply absent from pl.json, so the game shows them in English.
+        var state = (entry["languages"] as NJson.Linq.JArray ?? []).OfType<NJson.Linq.JObject>().FirstOrDefault(l => l["language"]?.ToString() == language);
+        var included = state?["included"]?.Type == NJson.Linq.JTokenType.Boolean ? (bool)state["included"]! : translated > 0;
+        var percent = total == 0 ? 0 : Math.Floor(translated * 1000.0 / total) / 10;
+        if (!included)
         {
-            Log($"⚠️  {modName}: incomplete ({translated}/{total}, missing {total - translated})", ConsoleColor.DarkYellow);
+            Log($"⚠️  {modName}: not in the pack in {language} ({(state is null ? "nothing translated" : "pack.json: included false")}) – skipping.", ConsoleColor.DarkYellow);
             continue;
         }
 
-        Log($"✅ {modName}: complete ({translated}/{total})", ConsoleColor.Green);
+        modStats.Add((modName, modVersion, ComputeJsonHash(plJson), translated, total, percent, complete));
+        if (complete)
+        {
+            Log($"✅ {modName}: complete ({translated}/{total})", ConsoleColor.Green);
+        }
+        else
+        {
+            Log($"🟡 {modName}: partly translated, {Percent(percent)} ({translated}/{total}, the missing {total - translated} stay in English)", ConsoleColor.DarkYellow);
+        }
         packedDirectories.Add(modFolder);
         foreach (var plFile in plFiles)
         {
@@ -286,9 +298,9 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         File.WriteAllText(targetPath, JsonHelper.FormatJson(mergedData), new UTF8Encoding(false));
     }
 
-    var completeMods = modStats.Where(s => s.complete).OrderBy(s => s.name, StringComparer.Ordinal).ToList();
-    var incompleteMods = modStats.Where(s => !s.complete).OrderBy(s => s.name, StringComparer.Ordinal).ToList();
-    var (changelogForZip, changelogForDist) = BuildChangelog(version, completeMods, incompleteMods, distDir);
+    var packedMods = modStats.OrderBy(s => s.name, StringComparer.Ordinal).ToList();
+    var incompleteMods = packedMods.Where(s => !s.complete).ToList();
+    var (changelogForZip, changelogForDist) = BuildChangelog(version, packedMods, incompleteMods, distDir);
     var changelogFilePath = Path.Combine(distDir, $"changelog_{version}.txt");
     File.WriteAllText(changelogFilePath, changelogForDist, new UTF8Encoding(false));
     File.WriteAllText(Path.Combine(buildDir, "changelog.txt"), changelogForZip, new UTF8Encoding(false));
@@ -318,7 +330,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
     Directory.Delete(buildDir, true);
     if (saveHistory)
     {
-        SaveBuildHistory(version, completeMods, distDir);
+        SaveBuildHistory(version, packedMods, distDir);
     }
     else
     {
@@ -327,10 +339,10 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
 
     Log($"\n✅ Built pack: {zipPath}", ConsoleColor.Green);
     Log($"📝 Changelog: {changelogFilePath}", ConsoleColor.Gray);
-    Log($"\n✅ Complete mods ({completeMods.Count}), ⚠️  incomplete ({incompleteMods.Count})", ConsoleColor.Gray);
+    Log($"\n✅ Packed mods ({packedMods.Count}), of them partly translated ({incompleteMods.Count})", ConsoleColor.Gray);
     foreach (var stat in incompleteMods)
     {
-        Log($"   - {stat.name}: {stat.translated}/{stat.total} translated", ConsoleColor.Gray);
+        Log($"   - {stat.name}: {Percent(stat.percent)} ({stat.translated}/{stat.total} translated)", ConsoleColor.Gray);
     }
 }
 
@@ -344,8 +356,8 @@ void AddFile(ZipArchive archive, string entryName, string path)
 
 (string changelogForZip, string changelogForDist) BuildChangelog(
     string version,
-    List<(string name, string version, string hash, int translated, int total, bool complete)> completeMods,
-    List<(string name, string version, string hash, int translated, int total, bool complete)> incompleteMods,
+    List<(string name, string version, string hash, int translated, int total, double percent, bool complete)> packedMods,
+    List<(string name, string version, string hash, int translated, int total, double percent, bool complete)> incompleteMods,
     string distDir)
 {
     var historyPath = Path.Combine(distDir, Paths.BuildHistory);
@@ -376,7 +388,7 @@ void AddFile(ZipArchive archive, string entryName, string path)
     var addedMods = new List<(string name, string version)>();
     var updatedMods = new List<(string name, string oldVersion, string newVersion)>();
     var fixedMods = new List<(string name, string version)>();
-    foreach (var mod in completeMods)
+    foreach (var mod in packedMods)
     {
         if (previousMods == null || !previousMods.TryGetValue(mod.name, out var previous))
         {
@@ -415,28 +427,26 @@ void AddFile(ZipArchive archive, string entryName, string path)
         zipReport.AppendLine();
         zipReport.AppendLine("📋 Full list of included mods:");
     }
-    foreach (var mod in completeMods)
+    foreach (var mod in packedMods)
     {
-        zipReport.AppendLine($"- {mod.name} v{mod.version}");
+        zipReport.AppendLine($"- {mod.name} v{mod.version}" + (mod.complete ? "" : $" ({Percent(mod.percent)})"));
     }
-
-    var distReport = new StringBuilder(zipReport.ToString());
     if (incompleteMods.Count > 0)
     {
-        distReport.AppendLine();
-        distReport.AppendLine();
-        distReport.AppendLine();
-        distReport.AppendLine("⚠️ Incomplete translations (not included):");
+        // D-875 of Rusty Scriptorium: partly translated mods are in the pack with what is translated; the rest shows in English in the game.
+        zipReport.AppendLine();
+        zipReport.AppendLine("🟡 Partly translated (the untranslated texts stay in English):");
         foreach (var mod in incompleteMods)
         {
-            distReport.AppendLine($"- {mod.name}: {mod.translated}/{mod.total} translated");
+            zipReport.AppendLine($"- {mod.name} v{mod.version}: {Percent(mod.percent)} ({mod.translated}/{mod.total})");
         }
     }
 
-    return (zipReport.ToString().TrimEnd(), distReport.ToString().TrimEnd());
+    var report = zipReport.ToString().TrimEnd();
+    return (report, report);
 }
 
-void SaveBuildHistory(string version, List<(string name, string version, string hash, int translated, int total, bool complete)> completeMods, string distDir)
+void SaveBuildHistory(string version, List<(string name, string version, string hash, int translated, int total, double percent, bool complete)> packedMods, string distDir)
 {
     var historyPath = Path.Combine(distDir, Paths.BuildHistory);
     var history = File.Exists(historyPath) ? NJson.Linq.JArray.Parse(File.ReadAllText(historyPath)) : new NJson.Linq.JArray();
@@ -445,17 +455,23 @@ void SaveBuildHistory(string version, List<(string name, string version, string 
         ["version"] = version,
         ["date"] = DateTime.UtcNow.ToString("yyyy-MM-dd"),
         ["timestamp"] = DateTime.UtcNow.ToString("o"),
-        ["modsCount"] = completeMods.Count,
-        ["mods"] = new NJson.Linq.JArray(completeMods.Select(m => new NJson.Linq.JObject
+        ["modsCount"] = packedMods.Count,
+        ["mods"] = new NJson.Linq.JArray(packedMods.Select(m => new NJson.Linq.JObject
         {
             ["name"] = m.name,
             ["version"] = m.version,
-            ["hash"] = m.hash
+            ["hash"] = m.hash,
+            ["translated"] = m.translated,
+            ["total"] = m.total,
+            ["percent"] = m.percent
         }).ToArray())
     });
     File.WriteAllText(historyPath, JsonHelper.FormatJson(history), new UTF8Encoding(false));
     Log($"📊 Build history saved to {Paths.DistFolder}/{Paths.BuildHistory}", ConsoleColor.Gray);
 }
+
+// A share in per cent the way the changelog writes it: one decimal, invariant ("93.4%").
+string Percent(double value) => value.ToString("0.#", System.Globalization.CultureInfo.InvariantCulture) + "%";
 
 string? Option(string name) => Array.IndexOf(args, name) is var i and >= 0 && i + 1 < args.Length ? args[i + 1] : null;
 

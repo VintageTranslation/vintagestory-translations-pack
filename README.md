@@ -9,7 +9,7 @@ repository; this repository only adds the build tool and the `TranslationReloade
 
 | Path | Written by | Content |
 | --- | --- | --- |
-| `pack.json` | workshop | The projects of the pack: `slug`, `name`, `kind`, `modId`, `version` (the working version) and `directory` (its numbered directory). Which projects are in the pack is set in the workshop (*Administration → Git*, switch *In the pack*), not here. |
+| `pack.json` | workshop | The projects of the pack: `slug`, `name`, `kind`, `modId`, `version` (the working version), `directory` (its numbered directory) and `languages` (per language `total`, `translated`, `percent` and `included`: whether the project enters the pack in that language). Which projects are in the pack is set in the workshop (*Administration → Git*, switch *In the pack*), not here. |
 | `<slug>/<N>/assets/<domain>/lang/` | workshop | `en.json` of the mod version and the exported `pl.json`. |
 | `<slug>/<N>/contributors.json` | workshop | The people who translated that version (display names). |
 | `projects.json`, `glossary.json`, `CONTRIBUTORS.md`, other `<slug>/` directories | workshop | The rest of the synchronization (see the workshop documentation, `docs/git.md`). |
@@ -42,11 +42,15 @@ dotnet scripts/mods.cs build 1.7.0
 ```
 
 `build <version> [--no-history] [--language pl]` reads `pack.json`, takes every project of the pack whose working version has a directory, and
-packs only the mods translated **completely** (every key of `en.json` has a non-empty translation); incomplete ones are listed with their
-counts. It writes `dist/PolishTranslationsPack_v<version>.zip` with `modinfo.json` (authors: the names of `contributors.json` of the packed
+packs every mod the workshop marks `included` for the language: also a **partly translated** one, with what is translated (in the workshop: at
+least one translated text). The texts without a translation are absent from `pl.json`, so the game shows them in English (it falls back to `en`
+for a missing key) or uses the mod's own translation; English is never written as a translation. The changelog and the console list the partly
+translated mods with their share (`Olla v1.4.2: 40.9% (9/22)`). Without `languages` in `pack.json` (an older push) a mod enters when anything
+of it is translated. It writes `dist/PolishTranslationsPack_v<version>.zip` with `modinfo.json` (authors: the names of `contributors.json` of the packed
 directories, then `translators.txt`), the `pl.json` files under `assets/<domain>/lang/`, `changelog.txt`, `modicon.png` and
 `TranslationReloader.dll`. A release (without `--no-history`) is added to `dist/build-history.json`, and the changelog compares it with the
-previous release: added mods, mods with a new version and translation fixes (the same version, a changed hash of `pl.json`). Commit `dist/build-history.json` and the
+previous release: added mods, mods with a new version and translation fixes (the same version, a changed hash of `pl.json`, also a partly
+translated mod with more translated texts); the history keeps the translated share of every mod. Commit `dist/build-history.json` and the
 changelog after a release.
 
 ## How it works in the game
