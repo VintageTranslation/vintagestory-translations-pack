@@ -3,7 +3,7 @@
 #:package Newtonsoft.Json@13.0.4
 
 // Builds the translations pack from the files Rusty Scriptorium pushes into this repository (README.md):
-// pack.json lists the projects of the pack with their working version, the numbered directory <slug>/<N>/ holding the English
+// pack.json lists the projects of the pack with their working version, the numbered directory <path>/<N>/ (mods/<slug>/<N>/) holding the English
 // files and the exported translations, and per language whether the project enters the pack (also a partly translated one). Nothing is downloaded and no file of the workbench is changed here.
 
 using System;
@@ -179,7 +179,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
 {
     if (string.IsNullOrWhiteSpace(versionArg))
     {
-        Log("❌ Usage: dotnet scripts/mods.cs build <version> [--no-history] [--language <code>]", ConsoleColor.Red);
+        Log("❌ Usage: dotnet tools/build/mods.cs build <version> [--no-history] [--language <code>]", ConsoleColor.Red);
         Environment.ExitCode = 2;
         return;
     }
@@ -218,16 +218,23 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
     foreach (var entry in NJson.Linq.JArray.Parse(File.ReadAllText(packFile)).OfType<NJson.Linq.JObject>())
     {
         var modName = entry["name"]?.ToString() ?? entry["slug"]?.ToString() ?? "?";
-        var slug = entry["slug"]?.ToString();
+        // The directory of the project as the workshop writes it (mods/<slug>, game/<slug>); the tool never builds the path itself.
+        var projectPath = entry["path"]?.ToString();
         var number = entry["directory"]?.Type == NJson.Linq.JTokenType.Integer ? (int?)(int)entry["directory"]! : null;
         var modVersion = entry["version"]?.ToString() ?? "unknown";
-        if (slug is null || number is null)
+        if (projectPath is not { Length: > 0 } || number is null)
         {
-            Log($"⚠️  {modName}: no working version with a directory in {Paths.PackJson} – skipping.", ConsoleColor.DarkYellow);
+            Log($"⚠️  {modName}: no path or no working version with a directory in {Paths.PackJson} – skipping.", ConsoleColor.DarkYellow);
+            continue;
+        }
+        if (Path.IsPathRooted(projectPath) || projectPath.Split('/').Any(s => s is "" or "." or ".."))
+        {
+            Log($"⚠️  {modName}: path '{projectPath}' in {Paths.PackJson} is not a directory of this repository – skipping.", ConsoleColor.DarkYellow);
             continue;
         }
 
-        var modFolder = Path.Combine(baseDir, slug, number.Value.ToString(System.Globalization.CultureInfo.InvariantCulture));
+        var dirName = projectPath + "/" + number.Value.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        var modFolder = Path.Combine(baseDir, dirName);
         var langFiles = Directory.Exists(modFolder)
             ? Directory.GetFiles(modFolder, "*.json", SearchOption.AllDirectories).Where(f => Path.GetFileName(Path.GetDirectoryName(f)) == "lang").ToList()
             : [];
@@ -235,7 +242,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         var plFiles = langFiles.Where(f => Path.GetFileName(f) == language + ".json").ToArray();
         if (enFiles.Length == 0)
         {
-            Log($"⚠️  {modName}: no en.json in {slug}/{number} – skipping.", ConsoleColor.DarkYellow);
+            Log($"⚠️  {modName}: no en.json in {dirName} – skipping.", ConsoleColor.DarkYellow);
             continue;
         }
         if (plFiles.Length == 0)
@@ -326,7 +333,7 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
         var modiconPath = Path.Combine(baseDir, Paths.ModIcon);
         if (File.Exists(modiconPath))
         {
-            AddFile(archive, Paths.ModIcon, modiconPath);
+            AddFile(archive, Path.GetFileName(Paths.ModIcon), modiconPath);
         }
         if (reloaderDllPath != null)
         {
@@ -490,7 +497,7 @@ switch (args.Length == 0 ? "help" : args[0].ToLowerInvariant())
         break;
     default:
         Log("Available commands:", ConsoleColor.White);
-        Log("  dotnet scripts/mods.cs build <version> [--no-history] [--language <code>]", ConsoleColor.Gray);
+        Log("  dotnet tools/build/mods.cs build <version> [--no-history] [--language <code>]", ConsoleColor.Gray);
         break;
 }
 
@@ -516,8 +523,9 @@ static class Paths
     public const string PackJson = "pack.json";
     public const string ContributorsFile = "contributors.json";
     public const string BuildHistory = "build-history.json";
-    public const string ModIcon = "modicon.png";
-    public const string Translators = "translators.txt";
-    public const string DistFolder = "dist";
-    public const string TranslationReloaderFolder = "TranslationReloader";
+    // The files of the tool, under tools/ of the repository (the workshop writes game/, mods/ and the root files).
+    public const string ModIcon = "tools/build/modicon.png";
+    public const string Translators = "tools/build/translators.txt";
+    public const string DistFolder = "tools/dist";
+    public const string TranslationReloaderFolder = "tools/TranslationReloader";
 }
