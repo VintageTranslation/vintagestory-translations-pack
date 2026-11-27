@@ -185,6 +185,14 @@ void BuildModPack(string? versionArg, string language, bool saveHistory)
     }
 
     var version = versionArg.Trim();
+    // The game reads modinfo.json "version" as SemVer: MAJOR.MINOR.PATCH with an optional pre-release (1.7.0, 1.7.0-test.20261127);
+    // anything else loads with a warning and a guessed 0.0.0 (seen with "test-20261126" in the game, 27.11.2026).
+    if (!System.Text.RegularExpressions.Regex.IsMatch(version, @"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(-[0-9A-Za-z-]+(\.[0-9A-Za-z-]+)*)?$"))
+    {
+        Log($"❌ Version '{version}' is not MAJOR.MINOR.PATCH[-pre-release], e.g. 1.7.0 or 1.7.0-test.20261127; the game would warn and guess 0.0.0.", ConsoleColor.Red);
+        Environment.ExitCode = 2;
+        return;
+    }
     var baseDir = Directory.GetCurrentDirectory();
     var packFile = Path.Combine(baseDir, Paths.PackJson);
     if (!File.Exists(packFile))

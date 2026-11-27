@@ -36,12 +36,12 @@ $env:VINTAGE_STORY = "C:\Program Files\Vintagestory"
 ```powershell
 git pull                                   # the newest push of the workshop
 # test build, not saved to the history
-dotnet scripts/mods.cs build test-$(Get-Date -Format "yyyyMMdd-HHmmss") --no-history
+dotnet scripts/mods.cs build 1.7.0-test.$(Get-Date -Format "yyyyMMddHHmmss") --no-history
 # release
 dotnet scripts/mods.cs build 1.7.0
 ```
 
-`build <version> [--no-history] [--language pl]` reads `pack.json`, takes every project of the pack whose working version has a directory, and
+`build <version> [--no-history] [--language pl]` takes a SemVer version (`1.7.0`, a test build `1.7.0-test.<stamp>`; the game warns about any other form), reads `pack.json`, takes every project of the pack whose working version has a directory, and
 packs every mod the workshop marks `included` for the language: also a **partly translated** one, with what is translated (in the workshop: at
 least one translated text). The texts without a translation are absent from `pl.json`, so the game shows them in English (it falls back to `en`
 for a missing key) or uses the mod's own translation; English is never written as a translation. The changelog and the console list the partly
