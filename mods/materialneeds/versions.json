@@ -1,0 +1,304 @@
+{
+  "project": "materialneeds",
+  "directories": [
+    {
+      "number": 1,
+      "exportedFrom": "0.0.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/morecolors/lang/en.json",
+          "sha256": "95596d85b24be51f6dcca7c9af540ad8d3a32e93e1788dc8f3da27c149adcbdb"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.1",
+          "version": "0.0.1",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T07:09:29Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.0.2",
+          "version": "0.0.2",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T07:51:01Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.0.3",
+          "version": "0.0.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T19:44:19Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.0.4",
+          "version": "0.0.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-08T23:40:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "exportedFrom": "0.0.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/morecolors/lang/en.json",
+          "sha256": "f0ad6b667e0d7c1d028a45648bcf883ca8a90a69736a41d121ad97cbd3220b0f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.0.5",
+          "version": "0.0.5",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-13T19:20:20Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.4",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "exportedFrom": "1.0.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/morecolors/lang/en.json",
+          "sha256": "a9a2a6c66612d2238cda91f0f3573692d1ab47c308fef8bf036cc33f92c1aed3"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-14T21:12:05Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "exportedFrom": "1.0.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/materialneeds/lang/en.json",
+          "sha256": "ec7765b527f305d561d969e20e81ff4d76beb20dbe6945e368aa898d00033880"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.1",
+          "version": "1.0.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-17T01:40:33Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "exportedFrom": "1.0.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/materialneeds/lang/en.json",
+          "sha256": "4e00effd0fe6cc58288ab131da0b138b21771a140aa7c3e578ce6fa7c1c0ed7e"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.3",
+          "version": "1.0.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-24T03:48:35Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.4",
+          "version": "1.0.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-25T00:02:27Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.5",
+          "version": "1.0.5",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-26T01:01:23Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.6",
+          "version": "1.0.6",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-26T06:47:57Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.0.8",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/materialneeds/lang/en.json",
+          "sha256": "cf209ef9c7f9c9c9539db36ef044a94908f401db2f72c794c4bc4b9430d14899"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.7",
+          "version": "1.0.7",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-27T23:18:47Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.0.8",
+          "version": "1.0.8",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-29T21:26:59Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
