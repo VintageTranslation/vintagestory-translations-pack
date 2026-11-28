@@ -328,6 +328,40 @@
           ]
         }
       ]
+    },
+    {
+      "number": 6,
+      "exportedFrom": "1.0.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/wildcrafttree/lang/en.json",
+          "sha256": "ee38a5caf2e3a879a5f2aec20f6b0ba7cfab470e83f94105b2e5bb59269e0b05"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-01-11T07:37:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.15",
+              "to": null
+            },
+            {
+              "from": "1.19.3",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

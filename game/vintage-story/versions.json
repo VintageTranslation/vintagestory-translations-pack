@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.9.14",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -29,7 +31,9 @@
     {
       "number": 2,
       "exportedFrom": "1.10.19",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -54,7 +58,9 @@
     {
       "number": 3,
       "exportedFrom": "1.11.11",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -79,7 +85,9 @@
     {
       "number": 4,
       "exportedFrom": "1.12.14",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -104,7 +112,9 @@
     {
       "number": 5,
       "exportedFrom": "1.13.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -129,7 +139,9 @@
     {
       "number": 6,
       "exportedFrom": "1.13.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -166,7 +178,9 @@
     {
       "number": 7,
       "exportedFrom": "1.13.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -191,7 +205,9 @@
     {
       "number": 8,
       "exportedFrom": "1.13.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -216,7 +232,9 @@
     {
       "number": 9,
       "exportedFrom": "1.14.10",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -241,7 +259,9 @@
     {
       "number": 10,
       "exportedFrom": "1.15.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -266,7 +286,9 @@
     {
       "number": 11,
       "exportedFrom": "1.15.10",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -291,7 +313,9 @@
     {
       "number": 12,
       "exportedFrom": "1.16.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -316,7 +340,9 @@
     {
       "number": 13,
       "exportedFrom": "1.17.12",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -341,7 +367,9 @@
     {
       "number": 14,
       "exportedFrom": "1.18.15",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -366,7 +394,9 @@
     {
       "number": 15,
       "exportedFrom": "1.19.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -391,7 +421,9 @@
     {
       "number": 16,
       "exportedFrom": "1.19.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -416,7 +448,9 @@
     {
       "number": 17,
       "exportedFrom": "1.19.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -441,7 +475,9 @@
     {
       "number": 18,
       "exportedFrom": "1.19.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -466,7 +502,9 @@
     {
       "number": 19,
       "exportedFrom": "1.19.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -491,7 +529,9 @@
     {
       "number": 20,
       "exportedFrom": "1.19.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -552,7 +592,9 @@
     {
       "number": 21,
       "exportedFrom": "1.20.0-rc.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -589,7 +631,9 @@
     {
       "number": 22,
       "exportedFrom": "1.20.0-rc.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -614,7 +658,9 @@
     {
       "number": 23,
       "exportedFrom": "1.20.0-rc.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -639,7 +685,9 @@
     {
       "number": 24,
       "exportedFrom": "1.20.0-rc.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -664,7 +712,9 @@
     {
       "number": 25,
       "exportedFrom": "1.20.0-rc.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -701,7 +751,9 @@
     {
       "number": 26,
       "exportedFrom": "1.20.0-rc.9",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -726,7 +778,9 @@
     {
       "number": 27,
       "exportedFrom": "1.20.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -751,7 +805,9 @@
     {
       "number": 28,
       "exportedFrom": "1.20.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -800,7 +856,9 @@
     {
       "number": 29,
       "exportedFrom": "1.20.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -873,7 +931,9 @@
     {
       "number": 30,
       "exportedFrom": "1.20.8-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -970,7 +1030,9 @@
     {
       "number": 31,
       "exportedFrom": "1.20.8-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -995,7 +1057,9 @@
     {
       "number": 32,
       "exportedFrom": "1.20.9",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1032,7 +1096,9 @@
     {
       "number": 33,
       "exportedFrom": "1.20.12",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1081,7 +1147,9 @@
     {
       "number": 34,
       "exportedFrom": "1.21.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1106,7 +1174,9 @@
     {
       "number": 35,
       "exportedFrom": "1.21.0-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1131,7 +1201,9 @@
     {
       "number": 36,
       "exportedFrom": "1.21.0-rc.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1156,7 +1228,9 @@
     {
       "number": 37,
       "exportedFrom": "1.21.0-rc.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1205,7 +1279,9 @@
     {
       "number": 38,
       "exportedFrom": "1.21.0-rc.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1230,7 +1306,9 @@
     {
       "number": 39,
       "exportedFrom": "1.21.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1255,7 +1333,9 @@
     {
       "number": 40,
       "exportedFrom": "1.21.1-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1280,7 +1360,9 @@
     {
       "number": 41,
       "exportedFrom": "1.21.1-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1305,7 +1387,9 @@
     {
       "number": 42,
       "exportedFrom": "1.21.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1330,7 +1414,9 @@
     {
       "number": 43,
       "exportedFrom": "1.21.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1403,7 +1489,9 @@
     {
       "number": 44,
       "exportedFrom": "1.21.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1428,7 +1516,9 @@
     {
       "number": 45,
       "exportedFrom": "1.21.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1477,7 +1567,9 @@
     {
       "number": 46,
       "exportedFrom": "1.22.0-pre.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1502,7 +1594,9 @@
     {
       "number": 47,
       "exportedFrom": "1.22.0-pre.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1527,7 +1621,9 @@
     {
       "number": 48,
       "exportedFrom": "1.22.0-pre.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1552,7 +1648,9 @@
     {
       "number": 49,
       "exportedFrom": "1.22.0-pre.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1577,7 +1675,9 @@
     {
       "number": 50,
       "exportedFrom": "1.22.0-pre.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1602,7 +1702,9 @@
     {
       "number": 51,
       "exportedFrom": "1.22.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1627,7 +1729,9 @@
     {
       "number": 52,
       "exportedFrom": "1.22.0-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1652,7 +1756,9 @@
     {
       "number": 53,
       "exportedFrom": "1.22.0-rc.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1677,7 +1783,9 @@
     {
       "number": 54,
       "exportedFrom": "1.22.0-rc.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1702,7 +1810,9 @@
     {
       "number": 55,
       "exportedFrom": "1.22.0-rc.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1727,7 +1837,9 @@
     {
       "number": 56,
       "exportedFrom": "1.22.0-rc.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1752,7 +1864,9 @@
     {
       "number": 57,
       "exportedFrom": "1.22.0-rc.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1777,7 +1891,9 @@
     {
       "number": 58,
       "exportedFrom": "1.22.0-rc.10",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1802,7 +1918,9 @@
     {
       "number": 59,
       "exportedFrom": "1.22.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1827,7 +1945,9 @@
     {
       "number": 60,
       "exportedFrom": "1.22.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1852,7 +1972,9 @@
     {
       "number": 61,
       "exportedFrom": "1.22.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1877,7 +1999,9 @@
     {
       "number": 62,
       "exportedFrom": "1.22.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1902,7 +2026,9 @@
     {
       "number": 63,
       "exportedFrom": "1.22.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1951,7 +2077,9 @@
     {
       "number": 64,
       "exportedFrom": "1.22.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -1976,7 +2104,9 @@
     {
       "number": 65,
       "exportedFrom": "1.23.0-pre.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -2001,7 +2131,9 @@
     {
       "number": 66,
       "exportedFrom": "1.23.0-pre.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",

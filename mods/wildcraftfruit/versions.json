@@ -1287,6 +1287,108 @@
           ]
         }
       ]
+    },
+    {
+      "number": 17,
+      "exportedFrom": "1.0.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/wildcraftfruit/lang/en.json",
+          "sha256": "c95c49834c627025057ca8391013a236897e759c887605cb6783e00c742c0991"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2023-10-09T06:46:17Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.18.14",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "exportedFrom": "1.4.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/wildcraftfruit/lang/en.json",
+          "sha256": "f368022c300c5a276d490cb6ffbbfd063ed84a212ae05d87aab6f15c0cc99098"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.2",
+          "version": "1.4.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-07-30T12:05:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.12",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "exportedFrom": "1.4.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/wildcraftfruit/lang/en.json",
+          "sha256": "d4a6f4f25b92da5abeff41ccfa36311f48105948a1927c247c0a672111ed6c57"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.3",
+          "version": "1.4.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-27T12:35:42Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

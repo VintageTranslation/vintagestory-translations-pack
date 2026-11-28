@@ -1804,6 +1804,627 @@
           ]
         }
       ]
+    },
+    {
+      "number": 50,
+      "exportedFrom": "1.7.0",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "bbbc24ef60a600c24686ab43e8a9935dd02b5e15231e41684492cbd31bcf0a11"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.0",
+          "version": "1.7.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-08-20T02:18:28Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "exportedFrom": "1.7.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "de2833a57352f3d2639659deee569f12e7c340789392079f8c5a5412b70b8cd4"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.1",
+          "version": "1.7.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-09-30T22:06:44Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "1.7.2",
+          "version": "1.7.2",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2024-10-03T22:40:13Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.19.8",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "exportedFrom": "1.7.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "7c755d44015049db23d72cc06ddb89426a1557c1ae57240918434786e34a5d62"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.3",
+          "version": "1.7.3",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-01-24T22:00:19Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.1",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "exportedFrom": "2.0.0-dev.2",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "3a64e0b59bee9556d74d46b955d4a4b525ab1908d8981347b76232ba2ffb5046"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.7.4",
+          "version": "1.7.4",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-02-14T20:52:08Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.20.4",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-dev.2",
+          "version": "2.0.0-dev.2",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-19T01:08:37Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.1",
+              "to": null
+            },
+            {
+              "from": "1.21.2",
+              "to": null
+            },
+            {
+              "from": "1.21.3",
+              "to": null
+            },
+            {
+              "from": "1.21.4",
+              "to": null
+            },
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "exportedFrom": "2.0.0-dev.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "40bc1f33a4aed1cc725706cc1df7a0f90f8908c0affab6cdeae57fef81fa7259"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.1",
+          "version": "2.0.0-dev.1",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-17T21:22:29Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-dev.3",
+          "version": "2.0.0-dev.3",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-10-23T01:00:05Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "exportedFrom": "2.0.0-dev.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "dae42fd6ab6e6251951a4e588e1b56d574dbdac5db38b01013f514470de64729"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.4",
+          "version": "2.0.0-dev.4",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-14T00:15:55Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "exportedFrom": "2.0.0-dev.5",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "f061290ff47735491a19d5bd08403c93e2748dd5a56d38d30d1f47a1191f93fc"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.5",
+          "version": "2.0.0-dev.5",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-11-21T18:32:38Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "exportedFrom": "2.0.0-dev.6",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "23efe349de3422a77b53a18993503a4c942804c43884b057976b6269846e4017"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.6",
+          "version": "2.0.0-dev.6",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2025-12-13T01:03:15Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "exportedFrom": "2.0.0-dev.7",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "293a5a69d115f1e91b6da1d3bbd74c607a1831095dfc818f71ad2700296da9f9"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.7",
+          "version": "2.0.0-dev.7",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-01-13T22:47:17Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.21.5",
+              "to": null
+            },
+            {
+              "from": "1.21.6",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "exportedFrom": "2.0.0-dev.8",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "318b80705baf9b0e339b4fa30b77e106c91a81e26577489b338af472ca683bb7"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.8",
+          "version": "2.0.0-dev.8",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-05-20T01:59:25Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "exportedFrom": "2.0.0-dev.9",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "6d0e4b7ee8fba8bccc15f6ae0daf252c88a5c2b7391e1a44cd0db37f39586d6d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.9",
+          "version": "2.0.0-dev.9",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-02T02:12:38Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "exportedFrom": "2.0.0-dev.12",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "eba2eba7ca464cdaf81883e1437fc96a0968683ba990b4ccf3edff88fa8ba9c0"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.10",
+          "version": "2.0.0-dev.10",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-14T21:00:05Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-dev.11",
+          "version": "2.0.0-dev.11",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-15T05:05:01Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.0.0-dev.12",
+          "version": "2.0.0-dev.12",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-06-15T16:32:26Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "exportedFrom": "2.0.0-dev.13",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "8d54a283f6a9285984e2c28c7459469a143f5b5bb2adad48a6d9ff840cd6e13f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.13",
+          "version": "2.0.0-dev.13",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-08-18T22:36:55Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "exportedFrom": "2.0.0-dev.14",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "baadcd94403a610e9724f06be6b1c78f3bd45f4741cb99e31384d9e2374385ae"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.14",
+          "version": "2.0.0-dev.14",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-08-20T05:11:54Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

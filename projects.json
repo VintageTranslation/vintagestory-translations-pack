@@ -65,6 +65,15 @@
     "assetId": "28197"
   },
   {
+    "slug": "attributerenderinglibrary",
+    "name": "Attribute Rendering Library",
+    "kind": "Mod",
+    "path": "mods/attributerenderinglibrary",
+    "modId": "attributerenderinglibrary",
+    "formerModIds": [],
+    "assetId": "26831"
+  },
+  {
     "slug": "atwatersedge",
     "name": "At Waters Edge",
     "kind": "Mod",
@@ -207,6 +216,15 @@
     "modId": "clothierheirloomsmod",
     "formerModIds": [],
     "assetId": "35308"
+  },
+  {
+    "slug": "configlib",
+    "name": "Config lib",
+    "kind": "Mod",
+    "path": "mods/configlib",
+    "modId": "configlib",
+    "formerModIds": [],
+    "assetId": "9551"
   },
   {
     "slug": "craftablecartographyfork",
@@ -510,6 +528,15 @@
     "assetId": "25170"
   },
   {
+    "slug": "jsonpatcheslib",
+    "name": "JSON Patches lib",
+    "kind": "Mod",
+    "path": "mods/jsonpatcheslib",
+    "modId": "jsonpatcheslib",
+    "formerModIds": [],
+    "assetId": "41772"
+  },
+  {
     "slug": "materialneeds",
     "name": "Material Needs",
     "kind": "Mod",
@@ -591,6 +618,15 @@
     "modId": "overhaullib",
     "formerModIds": [],
     "assetId": "22381"
+  },
+  {
+    "slug": "packyourshovel",
+    "name": "Pack Your Shovel",
+    "kind": "Mod",
+    "path": "mods/packyourshovel",
+    "modId": "packyourshovel",
+    "formerModIds": [],
+    "assetId": "26593"
   },
   {
     "slug": "palisadescontinued",
@@ -690,6 +726,15 @@
     "modId": "rottingstorage",
     "formerModIds": [],
     "assetId": "29647"
+  },
+  {
+    "slug": "seasonalbreeding",
+    "name": "Truth and Beauty: Seasonal Animal Breeding",
+    "kind": "Mod",
+    "path": "mods/seasonalbreeding",
+    "modId": "seasonalbreeding",
+    "formerModIds": [],
+    "assetId": "33661"
   },
   {
     "slug": "shearlib",
@@ -809,6 +854,15 @@
     "modId": "toolsmith",
     "formerModIds": [],
     "assetId": "22096"
+  },
+  {
+    "slug": "vigor",
+    "name": "Vigor",
+    "kind": "Mod",
+    "path": "mods/vigor",
+    "modId": "vigor",
+    "formerModIds": [],
+    "assetId": "26142"
   },
   {
     "slug": "vintage-story",
