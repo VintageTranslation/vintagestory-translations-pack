@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "0.1.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/craftablecartography/lang/en.json",
@@ -51,7 +53,9 @@
     {
       "number": 2,
       "exportedFrom": "0.1.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/craftablecartography/lang/en.json",
@@ -81,7 +85,9 @@
     {
       "number": 3,
       "exportedFrom": "0.1.14",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/craftablecartography/lang/en.json",

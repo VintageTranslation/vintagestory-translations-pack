@@ -1,7 +1,7 @@
 {
 	"loginfailure-wronglogincode": "Logowanie nie powiodło się: Nieprawidłowy kod dostępu do konta. Spróbuj ponownie lub poproś o nowy kod po około 65 minutach.",
 	"loginfailure-requirelogincode": "Wygląda na to, że zalogowałeś się z nowej lokalizacji. Aby upewnić się, że to Ty, wysłaliśmy kod dostępu do logowania na Twój adres e-mail. Wpisz ponownie hasło oraz kod dostępu poniżej.",
-	"loginfailure-missingemailorpassword": "Logowanie nie powiodło się: Brak adresu e-mail lub hasła",
+	"loginfailure-missingemailorpassword": "Logowanie nie powiodło się: Niewłaściwy e-mail lub hasło.",
 	"loginfailure-invalidemailorpassword": "Logowanie nie powiodło się: Nieprawidłowy adres e-mail lub hasło",
 	"loginfailure-temporarilyblocked": "Logowanie nieudane: Twój adres IP został zablokowany. Twój komputer może być zawirusowany. Zostaniesz odblokowany po {p0:# minut|# minucie|# minutach}.",
 	"loginfailure-cantconnect": "Logowanie nie powiodło się: nie można połączyć się z serwerem autoryzacji. Upewnij się, że masz dostęp do Internetu.",
@@ -479,7 +479,7 @@
 	"block-handbooktext-table-*marble": "Stoły z marmurowym blatem wymagają piły ze stali lub żelaza meteorytowego. Nie przetniesz marmuru gorszą piłą!",
 	"block-bed-woodaged-head-*": "Wiekowe drewniane łóżko",
 	"block-mantle": "Płaszcz ziemi",
-	"block-brickcourse-four-running-clinker": "Duże cegły klinkierowe (wiązanie wozówkowe)",
+	"block-brickcourse-four-running-clinker": "",
 	"blockdesc-brickcourse-four-running-clinker": "Używa tylko najmniej zdeformowanych cegieł klinkierowych, przez co jest mniej wydajny.",
 	"block-handbooktitle-brickcourse-*": "Wytwarzanie",
 	"block-handbooktext-brickcourse-*": "Cegły można wypalać w piecu jamowym, co pozwala uzyskać ograniczoną paletę kolorów. Można je także wypalać w piecu garncarskim, który umożliwia uzyskanie znacznie szerszego zakresu kolorów. Ponadto, bloki z 4 warstw większych cegieł mogą zostać przetworzone na bloki z mniejszych cegieł, które mają dwukrotnie więcej warstw.<br><br><strong>Polichromia</strong><br><br>Cegły różnych kolorów można łączyć przy użyciu dłuta, tworząc 3 typy wiązań - wozówkowe, główkowe lub pionowe. Każdy z tych typów wiązań może być przekształcony w wersję z przesunięciem, a wiązanie wozówkowe posiada także wersje przesunięte o 1/4 i 3/4 cegły. Dzięki zastosowaniu tych trzech podstawowych wiązań i ich przesunięć można stworzyć praktycznie dowolny wzór. Więcej informacji znajdziesz pod hasłem \"polichromia cegieł\".",

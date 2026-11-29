@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",

@@ -153,7 +153,9 @@
     {
       "number": 4,
       "exportedFrom": "1.0.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/immersiverope/lang/en.json",
@@ -208,7 +210,9 @@
     {
       "number": 5,
       "exportedFrom": "1.0.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/immersiverope/lang/en.json",

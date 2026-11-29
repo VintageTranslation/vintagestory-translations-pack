@@ -38,7 +38,9 @@
     {
       "number": 2,
       "exportedFrom": "1.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/dressmakers/lang/en.json",
@@ -72,7 +74,9 @@
     {
       "number": 3,
       "exportedFrom": "1.4.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/dressmakers/lang/en.json",
@@ -190,7 +194,9 @@
     {
       "number": 4,
       "exportedFrom": "1.5.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/dressmakers/lang/en.json",
@@ -253,7 +259,9 @@
     {
       "number": 5,
       "exportedFrom": "1.7.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/dressmakers/lang/en.json",
@@ -394,7 +402,9 @@
     {
       "number": 6,
       "exportedFrom": "1.8.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/dressmakers/lang/en.json",

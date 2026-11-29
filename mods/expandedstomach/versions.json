@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/expandedstomach/lang/en.json",
@@ -51,7 +53,9 @@
     {
       "number": 2,
       "exportedFrom": "1.2.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/expandedstomach/lang/en.json",
@@ -389,7 +393,9 @@
     {
       "number": 3,
       "exportedFrom": "1.4.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/expandedstomach/lang/en.json",

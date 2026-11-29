@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "0.4.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -85,7 +87,9 @@
     {
       "number": 2,
       "exportedFrom": "0.4.10-dev.9",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -255,7 +259,9 @@
     {
       "number": 3,
       "exportedFrom": "0.5.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -285,7 +291,9 @@
     {
       "number": 4,
       "exportedFrom": "0.5.1-dev.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -332,7 +340,9 @@
     {
       "number": 5,
       "exportedFrom": "0.6.0-dev.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -362,7 +372,9 @@
     {
       "number": 6,
       "exportedFrom": "0.7.1-dev.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -477,7 +489,9 @@
     {
       "number": 7,
       "exportedFrom": "0.8.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -592,7 +606,9 @@
     {
       "number": 8,
       "exportedFrom": "3.0.0-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -630,7 +646,9 @@
     {
       "number": 9,
       "exportedFrom": "3.0.0-rc.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -668,7 +686,9 @@
     {
       "number": 10,
       "exportedFrom": "3.0.1-rc.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -706,7 +726,9 @@
     {
       "number": 11,
       "exportedFrom": "2.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -806,7 +828,9 @@
     {
       "number": 12,
       "exportedFrom": "2.0.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",
@@ -881,7 +905,9 @@
     {
       "number": 13,
       "exportedFrom": "3.0.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/indappledgroves/lang/en.json",

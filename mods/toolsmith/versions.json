@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.13",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -221,7 +223,9 @@
     {
       "number": 2,
       "exportedFrom": "1.1.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -251,7 +255,9 @@
     {
       "number": 3,
       "exportedFrom": "1.1.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -349,7 +355,9 @@
     {
       "number": 4,
       "exportedFrom": "1.1.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -379,7 +387,9 @@
     {
       "number": 5,
       "exportedFrom": "1.1.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -433,7 +443,9 @@
     {
       "number": 6,
       "exportedFrom": "1.1.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -487,7 +499,9 @@
     {
       "number": 7,
       "exportedFrom": "1.1.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -541,7 +555,9 @@
     {
       "number": 8,
       "exportedFrom": "1.1.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -595,7 +611,9 @@
     {
       "number": 9,
       "exportedFrom": "1.1.9",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -718,7 +736,9 @@
     {
       "number": 10,
       "exportedFrom": "1.2.3-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -1094,7 +1114,9 @@
     {
       "number": 11,
       "exportedFrom": "1.2.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -1483,7 +1505,9 @@
     {
       "number": 12,
       "exportedFrom": "1.2.14",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -1774,7 +1798,9 @@
     {
       "number": 13,
       "exportedFrom": "1.2.19",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",
@@ -1944,7 +1970,9 @@
     {
       "number": 14,
       "exportedFrom": "1.2.20",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/toolsmith/lang/en.json",

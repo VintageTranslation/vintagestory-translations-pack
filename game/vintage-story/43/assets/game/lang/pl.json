@@ -1,7 +1,7 @@
 {
 	"loginfailure-wronglogincode": "Logowanie nie powiodło się: Nieprawidłowy kod dostępu do konta. Spróbuj ponownie lub poproś o nowy kod po około 65 minutach.",
 	"loginfailure-requirelogincode": "Wygląda na to, że zalogowałeś się z nowej lokalizacji. Aby upewnić się, że to Ty, wysłaliśmy kod dostępu do logowania na Twój adres e-mail. Wpisz ponownie hasło oraz kod dostępu poniżej.",
-	"loginfailure-missingemailorpassword": "Logowanie nie powiodło się: Brak adresu e-mail lub hasła",
+	"loginfailure-missingemailorpassword": "Logowanie nie powiodło się: Niewłaściwy e-mail lub hasło.",
 	"loginfailure-invalidemailorpassword": "Logowanie nie powiodło się: Nieprawidłowy adres e-mail lub hasło",
 	"loginfailure-temporarilyblocked": "Logowanie nieudane: Twój adres IP został zablokowany. Twój komputer może być zawirusowany. Zostaniesz odblokowany po {p0:# minut|# minucie|# minutach}.",
 	"loginfailure-cantconnect": "Logowanie nie powiodło się: nie można połączyć się z serwerem autoryzacji. Upewnij się, że masz dostęp do Internetu.",
@@ -566,7 +566,7 @@
 	"block-brickcourse-four-soldiero-brown": "Duże brązowe cegły (wiązanie pionowe z przesunięciem)",
 	"block-brickcourse-four-header-brown": "Duże brązowe cegły (wiązanie główkowe)",
 	"block-brickcourse-four-headero-brown": "Duże brązowe cegły (wiązanie główkowe z przesunięciem)",
-	"block-brickcourse-four-running-clinker": "Duże cegły klinkierowe (wiązanie wozówkowe)",
+	"block-brickcourse-four-running-clinker": "",
 	"blockdesc-brickcourse-four-running-clinker": "Używa tylko najmniej zdeformowanych cegieł klinkierowych, przez co jest mniej wydajny.",
 	"block-brickcourse-four-running-cream": "Duże kremowe cegły (wiązanie wozówkowe)",
 	"block-brickcourse-four-runningr-cream": "Duże kremowe cegły (wiązanie wozówkowe 1/4)",

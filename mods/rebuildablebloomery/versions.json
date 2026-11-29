@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/rebuildablebloomery/lang/en.json",
@@ -72,7 +74,9 @@
     {
       "number": 2,
       "exportedFrom": "1.0.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/rebuildablebloomery/lang/en.json",
@@ -114,7 +118,9 @@
     {
       "number": 3,
       "exportedFrom": "1.0.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/rebuildablebloomery/lang/en.json",

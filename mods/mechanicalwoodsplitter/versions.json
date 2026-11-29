@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/mechanicalwoodsplitter/lang/en.json",
@@ -34,7 +36,9 @@
     {
       "number": 2,
       "exportedFrom": "1.2.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/mechanicalwoodsplitter/lang/en.json",

@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "2.0.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -51,7 +53,9 @@
     {
       "number": 2,
       "exportedFrom": "2.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -98,7 +102,9 @@
     {
       "number": 3,
       "exportedFrom": "2.6.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -284,7 +290,9 @@
     {
       "number": 4,
       "exportedFrom": "3.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -442,7 +450,9 @@
     {
       "number": 5,
       "exportedFrom": "4.0.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -493,7 +503,9 @@
     {
       "number": 6,
       "exportedFrom": "4.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -680,7 +692,9 @@
     {
       "number": 7,
       "exportedFrom": "4.0.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -762,7 +776,9 @@
     {
       "number": 8,
       "exportedFrom": "4.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",
@@ -812,7 +828,9 @@
     {
       "number": 9,
       "exportedFrom": "5.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/automapmarkers/lang/en.json",

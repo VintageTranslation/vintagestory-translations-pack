@@ -218,6 +218,15 @@
     "assetId": "35308"
   },
   {
+    "slug": "commonlib",
+    "name": "Common Lib",
+    "kind": "Mod",
+    "path": "mods/commonlib",
+    "modId": "commonlib",
+    "formerModIds": [],
+    "assetId": "5457"
+  },
+  {
     "slug": "configlib",
     "name": "Config lib",
     "kind": "Mod",
@@ -499,6 +508,15 @@
     "modId": "indappledgroves",
     "formerModIds": [],
     "assetId": "4353"
+  },
+  {
+    "slug": "insanitylib",
+    "name": "Insanity Lib",
+    "kind": "Mod",
+    "path": "mods/insanitylib",
+    "modId": "insanitylib",
+    "formerModIds": [],
+    "assetId": "23451"
   },
   {
     "slug": "jackscomposting",

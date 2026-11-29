@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "0.0.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/bomb/lang/en.json",
@@ -102,7 +104,9 @@
     {
       "number": 2,
       "exportedFrom": "0.2.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/bomb/lang/en.json",

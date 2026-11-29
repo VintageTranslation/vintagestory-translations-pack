@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.1.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -185,7 +187,9 @@
     {
       "number": 2,
       "exportedFrom": "2.0.0-rc.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -249,7 +253,9 @@
     {
       "number": 3,
       "exportedFrom": "2.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -279,7 +285,9 @@
     {
       "number": 4,
       "exportedFrom": "2.1.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -317,7 +325,9 @@
     {
       "number": 5,
       "exportedFrom": "2.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -351,7 +361,9 @@
     {
       "number": 6,
       "exportedFrom": "3.0.0-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -447,7 +459,9 @@
     {
       "number": 7,
       "exportedFrom": "3.0.0-rc.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",
@@ -591,7 +605,9 @@
     {
       "number": 8,
       "exportedFrom": "3.3.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/jaunt/lang/en.json",

@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -54,7 +56,9 @@
     {
       "number": 2,
       "exportedFrom": "1.3.5-rc.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -100,7 +104,9 @@
     {
       "number": 3,
       "exportedFrom": "1.3.13",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -146,7 +152,9 @@
     {
       "number": 4,
       "exportedFrom": "1.3.15",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -176,7 +184,9 @@
     {
       "number": 5,
       "exportedFrom": "1.4.16-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -223,7 +233,9 @@
     {
       "number": 6,
       "exportedFrom": "1.4.20",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -304,7 +316,9 @@
     {
       "number": 7,
       "exportedFrom": "1.4.23",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -368,7 +382,9 @@
     {
       "number": 8,
       "exportedFrom": "1.4.32",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -500,7 +516,9 @@
     {
       "number": 9,
       "exportedFrom": "1.8.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -649,7 +667,9 @@
     {
       "number": 10,
       "exportedFrom": "2.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -687,7 +707,9 @@
     {
       "number": 11,
       "exportedFrom": "2.0.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -725,7 +747,9 @@
     {
       "number": 12,
       "exportedFrom": "2.0.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -763,7 +787,9 @@
     {
       "number": 13,
       "exportedFrom": "2.0.7",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -805,7 +831,9 @@
     {
       "number": 14,
       "exportedFrom": "2.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -908,7 +936,9 @@
     {
       "number": 15,
       "exportedFrom": "1.8.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -938,7 +968,9 @@
     {
       "number": 16,
       "exportedFrom": "1.8.4-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -972,7 +1004,9 @@
     {
       "number": 17,
       "exportedFrom": "1.8.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -1043,7 +1077,9 @@
     {
       "number": 18,
       "exportedFrom": "1.8.12",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -1361,7 +1397,9 @@
     {
       "number": 19,
       "exportedFrom": "1.9.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -1489,7 +1527,9 @@
     {
       "number": 20,
       "exportedFrom": "1.9.2-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -1523,7 +1563,9 @@
     {
       "number": 21,
       "exportedFrom": "1.9.2-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -1565,7 +1607,9 @@
     {
       "number": 22,
       "exportedFrom": "2.0.1-rc.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",
@@ -1731,7 +1775,9 @@
     {
       "number": 23,
       "exportedFrom": "2.0.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/fromgoldencombs/lang/en.json",

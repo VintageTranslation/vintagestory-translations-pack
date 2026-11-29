@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.6.13",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/xinvtweaks/lang/en.json",
@@ -34,7 +36,9 @@
     {
       "number": 2,
       "exportedFrom": "1.8.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/xinvtweaks/lang/en.json",

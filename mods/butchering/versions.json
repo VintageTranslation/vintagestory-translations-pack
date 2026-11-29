@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -51,7 +53,9 @@
     {
       "number": 2,
       "exportedFrom": "1.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -98,7 +102,9 @@
     {
       "number": 3,
       "exportedFrom": "1.0.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -128,7 +134,9 @@
     {
       "number": 4,
       "exportedFrom": "1.0.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -225,7 +233,9 @@
     {
       "number": 5,
       "exportedFrom": "1.0.9",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -259,7 +269,9 @@
     {
       "number": 6,
       "exportedFrom": "1.1.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -306,7 +318,9 @@
     {
       "number": 7,
       "exportedFrom": "1.1.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -387,7 +401,9 @@
     {
       "number": 8,
       "exportedFrom": "1.2.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -463,7 +479,9 @@
     {
       "number": 9,
       "exportedFrom": "1.3.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -497,7 +515,9 @@
     {
       "number": 10,
       "exportedFrom": "1.3.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -573,7 +593,9 @@
     {
       "number": 11,
       "exportedFrom": "1.4.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -687,7 +709,9 @@
     {
       "number": 12,
       "exportedFrom": "1.5.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -784,7 +808,9 @@
     {
       "number": 13,
       "exportedFrom": "1.5.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -839,7 +865,9 @@
     {
       "number": 14,
       "exportedFrom": "1.6.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -873,7 +901,9 @@
     {
       "number": 15,
       "exportedFrom": "1.6.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -907,7 +937,9 @@
     {
       "number": 16,
       "exportedFrom": "1.6.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -941,7 +973,9 @@
     {
       "number": 17,
       "exportedFrom": "1.6.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1017,7 +1051,9 @@
     {
       "number": 18,
       "exportedFrom": "1.6.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1093,7 +1129,9 @@
     {
       "number": 19,
       "exportedFrom": "1.7.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1182,7 +1220,9 @@
     {
       "number": 20,
       "exportedFrom": "1.7.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1229,7 +1269,9 @@
     {
       "number": 21,
       "exportedFrom": "1.7.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1293,7 +1335,9 @@
     {
       "number": 22,
       "exportedFrom": "1.8.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1340,7 +1384,9 @@
     {
       "number": 23,
       "exportedFrom": "1.8.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1374,7 +1420,9 @@
     {
       "number": 24,
       "exportedFrom": "1.9.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1404,7 +1452,9 @@
     {
       "number": 25,
       "exportedFrom": "1.9.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1434,7 +1484,9 @@
     {
       "number": 26,
       "exportedFrom": "1.9.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1464,7 +1516,9 @@
     {
       "number": 27,
       "exportedFrom": "1.10.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1545,7 +1599,9 @@
     {
       "number": 28,
       "exportedFrom": "1.10.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1579,7 +1635,9 @@
     {
       "number": 29,
       "exportedFrom": "1.10.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1613,7 +1671,9 @@
     {
       "number": 30,
       "exportedFrom": "1.10.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1681,7 +1741,9 @@
     {
       "number": 31,
       "exportedFrom": "1.10.17",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1885,7 +1947,9 @@
     {
       "number": 32,
       "exportedFrom": "1.12.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1932,7 +1996,9 @@
     {
       "number": 33,
       "exportedFrom": "1.13.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -1996,7 +2062,9 @@
     {
       "number": 34,
       "exportedFrom": "1.13.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -2026,7 +2094,9 @@
     {
       "number": 35,
       "exportedFrom": "1.13.6",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",
@@ -2102,7 +2172,9 @@
     {
       "number": 36,
       "exportedFrom": "1.14.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/butchering/lang/en.json",

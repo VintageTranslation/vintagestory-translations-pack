@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/bookbinders/lang/en.json",
@@ -38,7 +40,9 @@
     {
       "number": 2,
       "exportedFrom": "1.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/bookbinders/lang/en.json",
@@ -72,7 +76,9 @@
     {
       "number": 3,
       "exportedFrom": "1.4.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/bookbinders/lang/en.json",
@@ -233,7 +239,9 @@
     {
       "number": 4,
       "exportedFrom": "1.5.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/bookbinders/lang/en.json",

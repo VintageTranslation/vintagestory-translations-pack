@@ -72,7 +72,9 @@
     {
       "number": 2,
       "exportedFrom": "2.2.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/slowtox/lang/en.json",
@@ -106,7 +108,9 @@
     {
       "number": 3,
       "exportedFrom": "3.0.3",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/slowtox/lang/en.json",
@@ -337,7 +341,9 @@
     {
       "number": 4,
       "exportedFrom": "5.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/slowtox/lang/en.json",
@@ -708,7 +714,9 @@
     {
       "number": 5,
       "exportedFrom": "5.1.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/slowtox/lang/en.json",

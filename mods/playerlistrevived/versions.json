@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "2.3.8",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/playerlist/lang/en.json",

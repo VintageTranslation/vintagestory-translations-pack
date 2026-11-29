@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "0.3.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/realsmoke/lang/en.json",
@@ -133,7 +135,9 @@
     {
       "number": 2,
       "exportedFrom": "0.6.4",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/realsmoke/lang/en.json",
@@ -434,7 +438,9 @@
     {
       "number": 3,
       "exportedFrom": "0.6.5",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/realsmoke/lang/en.json",
@@ -496,7 +502,9 @@
     {
       "number": 4,
       "exportedFrom": "1.2.0-rc.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/realsmoke/lang/en.json",
@@ -1521,7 +1529,9 @@
     {
       "number": 5,
       "exportedFrom": "2.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/realsmoke/lang/en.json",

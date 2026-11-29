@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.2.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/enhancedhandbook/lang/en.json",
@@ -68,7 +70,9 @@
     {
       "number": 2,
       "exportedFrom": "1.5.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/enhancedhandbook/lang/en.json",
@@ -136,7 +140,9 @@
     {
       "number": 3,
       "exportedFrom": "1.6.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/enhancedhandbook/lang/en.json",
@@ -170,7 +176,9 @@
     {
       "number": 4,
       "exportedFrom": "1.7.1",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/enhancedhandbook/lang/en.json",
@@ -245,7 +253,9 @@
     {
       "number": 5,
       "exportedFrom": "1.8.2",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/enhancedhandbook/lang/en.json",

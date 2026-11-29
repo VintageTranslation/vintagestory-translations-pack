@@ -1119,6 +1119,18 @@
           "gameVersions": []
         },
         {
+          "label": "1.20.11-rc.1",
+          "version": "1.20.11-rc.1",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
           "label": "1.20.11",
           "version": "1.20.11",
           "iteration": 1,
@@ -1439,6 +1451,18 @@
         {
           "label": "1.21.2-rc.2",
           "version": "1.21.2-rc.2",
+          "iteration": 1,
+          "line": "1.21",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        },
+        {
+          "label": "1.21.2-rc.3",
+          "version": "1.21.2-rc.3",
           "iteration": 1,
           "line": "1.21",
           "origin": "GameCatalog",
@@ -2148,6 +2172,60 @@
           "line": "1.23",
           "origin": "GameCatalog",
           "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "exportedFrom": "1.20.0-rc.1",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "6bdbc6e1de9e3ff89a9f94889fc04cfdbf83232dc093fecd5c7ce36f534f8b93"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.20.0-rc.1",
+          "version": "1.20.0-rc.1",
+          "iteration": 1,
+          "line": "1.20",
+          "origin": "GameCatalog",
+          "channel": "unstable",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "exportedFrom": "1.22.0-rc.5",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "da131dc9909251e154ca4d2a99dcefd1a59c3b21cf788a7b5a18c5af4be87903"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.22.0-rc.5",
+          "version": "1.22.0-rc.5",
+          "iteration": 1,
+          "line": "1.22",
+          "origin": "GameCatalog",
+          "channel": "unstable",
           "publishedAt": null,
           "prerelease": true,
           "superseded": false,

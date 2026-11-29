@@ -4,7 +4,9 @@
     {
       "number": 1,
       "exportedFrom": "1.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -74,7 +76,9 @@
     {
       "number": 2,
       "exportedFrom": "2.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
@@ -136,7 +140,9 @@
     {
       "number": 3,
       "exportedFrom": "3.0.0",
-      "languages": [],
+      "languages": [
+        "pl"
+      ],
       "files": [
         {
           "path": "assets/game/lang/en.json",
