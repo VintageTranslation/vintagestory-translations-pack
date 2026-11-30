@@ -7,5 +7,5 @@ who reviewed or approved them. The numbers count the texts of the current files.
 
 | Person | Translations | Reviews | Projects |
 | --- | ---: | ---: | --- |
-| Mefistos\_ | 135 | 0 | vintage-story |
+| Mefistos\_ | 144 | 0 | vintage-story |
 | FlayedCrusader | 1 | 0 | vintage-story |
