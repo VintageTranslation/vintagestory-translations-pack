@@ -2259,6 +2259,33 @@
           "gameVersions": []
         }
       ]
+    },
+    {
+      "number": 70,
+      "exportedFrom": "1.23.0-pre.4",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/game/lang/en.json",
+          "sha256": "60f4f4b536233e17ac421106f3ecb4f4e804c4da9c12348823c8b01dfd523e62"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.23.0-pre.4",
+          "version": "1.23.0-pre.4",
+          "iteration": 1,
+          "line": "1.23",
+          "origin": "GameCatalog",
+          "channel": "pre",
+          "publishedAt": null,
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": []
+        }
+      ]
     }
   ]
 }
