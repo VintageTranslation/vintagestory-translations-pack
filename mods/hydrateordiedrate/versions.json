@@ -4657,7 +4657,7 @@
     },
     {
       "number": 35,
-      "exportedFrom": "2.5.11",
+      "exportedFrom": "2.5.12",
       "languages": [
         "pl"
       ],
@@ -4856,6 +4856,51 @@
           "origin": "ModDb",
           "channel": null,
           "publishedAt": "2026-11-11T10:08:12Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "2.5.12",
+          "version": "2.5.12",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-13T22:49:29Z",
           "prerelease": false,
           "superseded": false,
           "gameVersions": [

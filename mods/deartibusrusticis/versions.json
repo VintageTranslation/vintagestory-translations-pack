@@ -645,6 +645,66 @@
           ]
         }
       ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.0.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/deartibusrusticis/lang/en.json",
+          "sha256": "082595ee9fb90efe1ddd6012355cf8d5ef995c588b4787d5ee6616edbecdf259"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.0.0",
+          "version": "1.0.0",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-21T15:53:04Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

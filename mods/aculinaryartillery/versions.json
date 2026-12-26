@@ -1837,6 +1837,98 @@
           ]
         }
       ]
+    },
+    {
+      "number": 30,
+      "exportedFrom": "2.0.0-dev.33",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/aculinaryartillery/lang/en.json",
+          "sha256": "4028e0a64f2ea27cc7682fb2d60ea7d2c400326cdfa79a741f7a4139efc8670d"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.33",
+          "version": "2.0.0-dev.33",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-12T03:37:45Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "exportedFrom": "2.0.0-dev.34",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/aculinaryartillery/lang/en.json",
+          "sha256": "6ba614039cb35d43f4783dd5788e7c3fe82b1780c5a974eb909c1500c8e4ab56"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.34",
+          "version": "2.0.0-dev.34",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-21T05:50:43Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

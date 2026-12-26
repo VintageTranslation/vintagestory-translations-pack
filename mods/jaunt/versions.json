@@ -820,6 +820,66 @@
           ]
         }
       ]
+    },
+    {
+      "number": 9,
+      "exportedFrom": "3.4.0",
+      "languages": [
+        "pl"
+      ],
+      "files": [
+        {
+          "path": "assets/jaunt/lang/en.json",
+          "sha256": "80c9bda3cbf332bff76d11c56a981ffe86c875633d3f75a1a08d7401f45a5514"
+        }
+      ],
+      "versions": [
+        {
+          "label": "3.4.0",
+          "version": "3.4.0",
+          "iteration": 1,
+          "line": "3",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-13T21:45:24Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

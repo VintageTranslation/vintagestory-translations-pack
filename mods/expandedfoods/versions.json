@@ -2425,6 +2425,130 @@
           ]
         }
       ]
+    },
+    {
+      "number": 64,
+      "exportedFrom": "2.0.0-dev.19",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/compatibility/acorns/en.json",
+          "sha256": "73cd823139541dcc3c3c98eba8d9b79950808202aebc26a43f766db1c2988bcc"
+        },
+        {
+          "path": "assets/expandedfoods/lang/compatibility/ancienttools/en.json",
+          "sha256": "dc95c6f9cf1503621a699673692333d87b70423a86ccbc1ed5c526e3329a4b72"
+        },
+        {
+          "path": "assets/expandedfoods/lang/compatibility/moreanimals/en.json",
+          "sha256": "a934792c1e461054610522ca2096af9271d384a525cb7e15e53b0bfe3d50c259"
+        },
+        {
+          "path": "assets/expandedfoods/lang/compatibility/primitivesurvival/en.json",
+          "sha256": "9cecd48f5a00fc4e46b3d5424a0b284a11637da1ae1044e8289a916926436fbf"
+        },
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "2af3ccfed39b456a671d212ac8e949d6ded1e69ed5461b4d8fc72eb8bd5e7e7c"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.19",
+          "version": "2.0.0-dev.19",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-12T03:38:58Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "exportedFrom": "2.0.0-dev.20",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/expandedfoods/lang/compatibility/acorns/en.json",
+          "sha256": "73cd823139541dcc3c3c98eba8d9b79950808202aebc26a43f766db1c2988bcc"
+        },
+        {
+          "path": "assets/expandedfoods/lang/compatibility/ancienttools/en.json",
+          "sha256": "dc95c6f9cf1503621a699673692333d87b70423a86ccbc1ed5c526e3329a4b72"
+        },
+        {
+          "path": "assets/expandedfoods/lang/compatibility/moreanimals/en.json",
+          "sha256": "a934792c1e461054610522ca2096af9271d384a525cb7e15e53b0bfe3d50c259"
+        },
+        {
+          "path": "assets/expandedfoods/lang/compatibility/primitivesurvival/en.json",
+          "sha256": "9cecd48f5a00fc4e46b3d5424a0b284a11637da1ae1044e8289a916926436fbf"
+        },
+        {
+          "path": "assets/expandedfoods/lang/en.json",
+          "sha256": "e21df2bec5bb731ae24280f05f822b19d7dd8f5a9f069b7082b57d8721a647da"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.20",
+          "version": "2.0.0-dev.20",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-21T05:50:49Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

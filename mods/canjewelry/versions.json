@@ -3665,6 +3665,53 @@
           ]
         }
       ]
+    },
+    {
+      "number": 50,
+      "exportedFrom": "0.8.4",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/canjewelry/lang/en.json",
+          "sha256": "ca8e3e653790f7e32d2631f47e8ccb5da0bc483ce48507aca849bcd3178b820a"
+        }
+      ],
+      "versions": [
+        {
+          "label": "0.8.3",
+          "version": "0.8.3",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-11-29T18:58:36Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "0.8.4",
+          "version": "0.8.4",
+          "iteration": 1,
+          "line": "0",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-11-29T19:16:11Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }

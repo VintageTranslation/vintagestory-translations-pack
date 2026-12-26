@@ -695,6 +695,40 @@
           ]
         }
       ]
+    },
+    {
+      "number": 8,
+      "exportedFrom": "1.4.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/stonebakeoven/lang/en.json",
+          "sha256": "6d07597887236c9c5edc6899e15f28ed588e21d5e332806584161def910ea1af"
+        }
+      ],
+      "versions": [
+        {
+          "label": "1.4.1",
+          "version": "1.4.1",
+          "iteration": 1,
+          "line": "1",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-25T12:51:40Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.7",
+              "to": null
+            },
+            {
+              "from": "1.22.8",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }
