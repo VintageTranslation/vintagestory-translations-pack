@@ -1096,7 +1096,7 @@
     },
     {
       "number": 11,
-      "exportedFrom": "4.4.0",
+      "exportedFrom": "4.4.1",
       "languages": [],
       "files": [
         {
@@ -1146,6 +1146,55 @@
             },
             {
               "from": "1.22.7",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "4.4.1",
+          "version": "4.4.1",
+          "iteration": 1,
+          "line": "4",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-26T06:12:45Z",
+          "prerelease": false,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.0",
+              "to": null
+            },
+            {
+              "from": "1.22.1",
+              "to": null
+            },
+            {
+              "from": "1.22.2",
+              "to": null
+            },
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            },
+            {
+              "from": "1.22.8",
               "to": null
             }
           ]
