@@ -1929,6 +1929,56 @@
           ]
         }
       ]
+    },
+    {
+      "number": 32,
+      "exportedFrom": "2.0.0-dev.35",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/aculinaryartillery/lang/en.json",
+          "sha256": "e40b3dbbc95b849f35fc184cc8b95e1b98fd53b8d6995a2c0d6e730c51b1ea5f"
+        }
+      ],
+      "versions": [
+        {
+          "label": "2.0.0-dev.35",
+          "version": "2.0.0-dev.35",
+          "iteration": 1,
+          "line": "2",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-30T22:22:23Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.22.3",
+              "to": null
+            },
+            {
+              "from": "1.22.4",
+              "to": null
+            },
+            {
+              "from": "1.22.5",
+              "to": null
+            },
+            {
+              "from": "1.22.6",
+              "to": null
+            },
+            {
+              "from": "1.22.7",
+              "to": null
+            },
+            {
+              "from": "1.22.8",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }
