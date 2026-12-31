@@ -1200,6 +1200,36 @@
           ]
         }
       ]
+    },
+    {
+      "number": 12,
+      "exportedFrom": "5.0.0-rc.1",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/statushudcont/lang/en.json",
+          "sha256": "795669362156d82562338cd402b8b0bc9ecb251999b49b33ebb63e78f9a9f130"
+        }
+      ],
+      "versions": [
+        {
+          "label": "5.0.0-rc.1",
+          "version": "5.0.0-rc.1",
+          "iteration": 1,
+          "line": "5",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2026-12-31T00:13:09Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.23.0-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }
