@@ -1230,6 +1230,53 @@
           ]
         }
       ]
+    },
+    {
+      "number": 13,
+      "exportedFrom": "5.0.0-rc.3",
+      "languages": [],
+      "files": [
+        {
+          "path": "assets/statushudcont/lang/en.json",
+          "sha256": "97dc3e5587784c313c9e31f8a00cae825b3c39a85b1e29357eecb3b062814d99"
+        }
+      ],
+      "versions": [
+        {
+          "label": "5.0.0-rc.2",
+          "version": "5.0.0-rc.2",
+          "iteration": 1,
+          "line": "5",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2027-01-01T03:44:08Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.23.0-rc.1",
+              "to": null
+            }
+          ]
+        },
+        {
+          "label": "5.0.0-rc.3",
+          "version": "5.0.0-rc.3",
+          "iteration": 1,
+          "line": "5",
+          "origin": "ModDb",
+          "channel": null,
+          "publishedAt": "2027-01-01T06:59:25Z",
+          "prerelease": true,
+          "superseded": false,
+          "gameVersions": [
+            {
+              "from": "1.23.0-rc.1",
+              "to": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }
